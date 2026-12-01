@@ -10,17 +10,17 @@ Salidas, extractos y capturas que respaldan lo que dicen el README del repositor
 | [`esquema-audit-pruebas-2026-10-08.txt`](esquema-audit-pruebas-2026-10-08.txt) | Esquema de SOAR-AUDIT en la base de pruebas: a) dos inquilinos en paralelo, b) un inquilino con 8 conexiones, c) `UPDATE`, `DELETE` y `TRUNCATE` rechazados en la bitácora y d) manipulación detectada por la cadena de hash | 08-10-2026 |
 | [`esquema-audit-servidor-2026-10-08.txt`](esquema-audit-servidor-2026-10-08.txt) | Las mismas pruebas en SOAR-CORE-01 | 08-10-2026 |
 | [`2026-11-02_ar-windows/`](2026-11-02_ar-windows/README.md) | Scripts de Active Response de Windows en EP-WKS-01 (bloquear la IP, deshabilitar la cuenta y aislar el equipo), a mano y por la API | 02-11-2026 |
+| [`2026-11-03_prueba-integral/`](2026-11-03_prueba-integral/README.md) | Prueba integral 1, escenarios E1 a E7, con la `v1.0.0-rc2`: tickets, tiempos y capturas de E3 (Telegram y consola) | 03-11-2026 |
+| [`2026-11-10_prueba-integral-2/`](2026-11-10_prueba-integral-2/README.md) | Prueba integral 2: las 10 acciones en Linux y Windows (parte A) y los escenarios por familia, 24 de 25 playbooks (parte B) | 10 al 12-11-2026 |
 | [`2026-11-12_pb-f6-05/`](2026-11-12_pb-f6-05/README.md) | PB-F6-05 de punta a punta en EP-WKS-01: alerta 100120, aprobación por Telegram, el servicio detenido y la reversión desde la consola | 11 y 12-11-2026 |
 
-## Lo que se agrega en la semana de cierre
+## Otras evidencias
 
-| Qué | Quién | Cuándo |
-| :--- | :--- | :--- |
-| Tickets #19 y #20 del 20-10: el primer recorrido completo con alertas reales (fuerza bruta por SSH, bloqueo de la IP en EP-SRV-01) | Nicolás | Jue 29-10 |
-| Reversión automática del 21-10: la regla se quitó a los 60 minutos y 3 segundos | Nicolás | Jue 29-10 |
-| Prueba integral, escenarios E1 a E7 ([parte 15 de la guía](../../../../Instalacion/10-Operacion-y-Verificacion/15-verificacion-de-punta-a-punta.md)): capturas de Telegram y de la consola, extractos de registros y de la bitácora | Nicolás y Patricio | Jue 29-10 |
-| Tabla de métricas de cada escenario: familia y medida esperadas y obtenidas, tiempos y falla segura | Patricio | Vie 30-10 |
-| Prueba de estrés: 30 alertas en 10 minutos y apertura del cortacircuito (E6) | Patricio | Vie 30-10 |
+- El primer recorrido completo con alertas reales (tickets 19 y 20, 20-10) y la reversión automática a los 60 minutos y
+  3 segundos (21-10) están en los registros de trabajo de esas fechas (`../registro/`).
+- Las mediciones de la IA están en [`../../decision/mediciones/resultados/`](../../decision/mediciones/resultados/).
+- Los 4 videos de la demostración están en [`Documentacion/Presentacion/assets/videos/`](../../../../Documentacion/Presentacion/assets/videos/).
+- El documento 6.3 tiene el ticket de cada caso de prueba y de cada playbook.
 
 ## Cómo se guarda
 

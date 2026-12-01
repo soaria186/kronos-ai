@@ -35,6 +35,10 @@ repositorio, la guía de instalación y los 31 documentos.
 | 27-10 | [Historial de GitHub](historial-github/README.md) | Registro | Equipo | Issues y PR #1 a #84 del repositorio anterior, exportados antes de la mudanza a `soaria186` (#34) |
 | 01-11 | [KRO-LOG-2026-11-01](KRO-LOG-2026-11-01_ramas_borradas.md) | Registro | Rodrigo | Las ramas ya mezcladas que se borraron, con su punta en este repositorio para recuperarlas |
 | 02-11 | [KRO-ACTA-2026-11-02](KRO-ACTA-2026-11-02_decisiones_del_po.md) | Acta | Nicolás | Decisiones del Product Owner: aprobación de D-57 a D-65, D-66 a D-68 y fechas de la prueba integral, el cierre y la defensa |
+| 10 al 12-11 | [KRO-LOG-2026-11-10](KRO-LOG-2026-11-10_prueba_integral_2.md) | Registro | Los tres | Prueba integral 2: las 10 acciones, 24 de 25 playbooks de punta a punta y decisiones D-74 a D-80 |
+| 19-11 | [KRO-LOG-2026-11-19](KRO-LOG-2026-11-19_revision_servidor.md) | Registro | Nicolás | Revisión de sólo lectura del servidor tras el incidente de seguridad del proveedor |
+| 23 y 24-11 | [KRO-LOG-2026-11-24](KRO-LOG-2026-11-24_grabacion_videos.md) | Registro | Equipo | Grabación de los 4 videos de la defensa, problemas del laboratorio y hallazgos |
+| 01-12 | [KRO-LOG-2026-12-01](KRO-LOG-2026-12-01_cierre.md) | Registro | Nicolás | Cierre de la versión 1.0.0: presentación, documentos, PDF y release |
 
 ## Cómo se agrega un registro
 
