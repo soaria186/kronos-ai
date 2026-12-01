@@ -25,7 +25,7 @@ indicar dónde está cada uno sin buscarlo entre las carpetas de `Documentacion/
 
 ## Copias y originales
 
-- Las copias son iguales a su original al 12-11-2026. **El original manda**: si cambia, se vuelve a copiar.
+- Las copias son iguales a su original al 01-12-2026. **El original manda**: si cambia, se vuelve a copiar.
 - Los documentos propios se editan aquí, con el mismo formato y control de versiones que los 31 documentos.
 - Para volver a copiar los originales, desde la raíz del repositorio (PowerShell):
 
