@@ -48,6 +48,15 @@ lleva en su portada un código (1.1 a 6.5) que indica su área y su orden.
 | 6.4 | Pruebas Deterministas y Regresión de Reglas | [`Calidad/Pruebas-deterministas-regresion.docx`](Calidad/Pruebas-deterministas-regresion.docx) |
 | 6.5 | Pruebas de Carga, Estrés y Latencia | [`Calidad/Pruebas-carga-estres-latencia.docx`](Calidad/Pruebas-carga-estres-latencia.docx) |
 
+## Documentos del cierre
+
+| Código | Documento | Archivo |
+| :-: | :--- | :--- |
+| IF | Informe final del proyecto (con resumen en inglés) | [`Cierre/Informe-final.docx`](Cierre/Informe-final.docx) |
+| M.1 | Manual del encargado de TI | [`Cierre/Manual-encargado-TI.docx`](Cierre/Manual-encargado-TI.docx) |
+
+Los PDF de los 31 documentos y de estos dos están en [`../Fase 2/Documentación Grupal/PDF`](../Fase%202/Documentaci%C3%B3n%20Grupal/PDF/).
+
 ## Presentación de la defensa
 
 [`Presentacion/`](Presentacion/) tiene la presentación para la comisión: 20 diapositivas en Reveal.js y los 4 videos
