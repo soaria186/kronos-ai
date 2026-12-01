@@ -12,6 +12,10 @@ lleva en su portada un código (1.1 a 6.5) que indica su área y su orden.
 | 5. Seguridad | [`Seguridad/`](Seguridad/) | 6 |
 | 6. Calidad y pruebas | [`Calidad/`](Calidad/) | 5 |
 
+La carpeta [`Documentos-Evidencias/`](Documentos-Evidencias/) reúne, en un archivo por ítem, los documentos que puede pedir la
+revisión del proyecto (inicio, metodología, Scrum, requisitos y documentación técnica), con copias de los originales
+y los documentos propios que no estaban en otra carpeta.
+
 ## Índice
 
 | Código | Documento | Archivo |
@@ -47,6 +51,15 @@ lleva en su portada un código (1.1 a 6.5) que indica su área y su orden.
 | 6.3 | Especificación de Casos de Prueba funcionales y de integración | [`Calidad/Casos-prueba.docx`](Calidad/Casos-prueba.docx) |
 | 6.4 | Pruebas Deterministas y Regresión de Reglas | [`Calidad/Pruebas-deterministas-regresion.docx`](Calidad/Pruebas-deterministas-regresion.docx) |
 | 6.5 | Pruebas de Carga, Estrés y Latencia | [`Calidad/Pruebas-carga-estres-latencia.docx`](Calidad/Pruebas-carga-estres-latencia.docx) |
+
+## Documentos del cierre
+
+| Código | Documento | Archivo |
+| :-: | :--- | :--- |
+| IF | Informe final del proyecto (con resumen en inglés) | [`Cierre/Informe-final.docx`](Cierre/Informe-final.docx) |
+| M.1 | Manual del encargado de TI | [`Cierre/Manual-encargado-TI.docx`](Cierre/Manual-encargado-TI.docx) |
+
+Los PDF de los 31 documentos y de estos dos están en [`../Fase 2/Documentación Grupal/PDF`](../Fase%202/Documentaci%C3%B3n%20Grupal/PDF/).
 
 ## Presentación de la defensa
 

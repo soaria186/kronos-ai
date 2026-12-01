@@ -2,9 +2,41 @@
 
 Cambios de Kronos AI por sprint y por versión, con el pull request de cada uno. Las versiones siguen el [versionado semántico](https://semver.org/lang/es/); `main` recibe sólo versiones publicadas y `develop` integra el trabajo del sprint (ver [CONTRIBUTING.md](../../.github/CONTRIBUTING.md)).
 
-## Sin publicar: semana de cierre (26-10 al 01-11-2026)
+## 1.0.0 (01-12-2026)
 
-Milestone [«v1.0: cierre»](https://github.com/soaria186/kronos-ai/milestone/1). Esta sección pasa a ser la versión 1.0.0 al publicarla.
+Versión final del proyecto, en `main` con la etiqueta `v1.0.0`. Reúne la semana de cierre (abajo), el Sprint 4 y el Sprint 5. Antes hubo cuatro versiones candidatas: `v1.0.0-rc1` (01-11), `rc2` (02-11, prueba integral 1), `rc3` (10-11) y `rc4` (12-11, prueba integral 2).
+
+### Agregado
+
+- **Las 25 medidas del catálogo con actuador real** (D-69): consulta de nivel 0 por la API de Wazuh (#61), `kronos-bloquear-destino` (#63) y `kronos-limitar-conexiones` (#64), catálogo con las 10 acciones activas en Linux y Windows (#65, #71) y cobertura de las 25 con las reglas de sobre 100116 a 100128, VALIDATE, EXECUTE y NOTIFY (#73).
+- El paso 2 de la IA sólo ofrece las medidas que se pueden aplicar con los datos de la alerta, el tipo de equipo (arquetipos puesto y servidor) y la severidad (opción B, D-74) (#68).
+- Prompt v5, medido con los 150 casos y con E3 y E4 reales y aprobado por los tres (D-67): ninguna medida imposible y errores puesto↔servidor de 13 a 6 (#81).
+- Límites de tasa de la v1.0.0 en 50 por PyME, por equipo y por playbook en una hora, y 50 de nivel 2 por día (D-80) (#76).
+- Presentación de la defensa con los 4 videos de la demostración en `Documentacion/Presentacion/` (#87) y en `Fase 3/` (#89).
+- Informe final, manual del encargado de TI y los PDF de los documentos.
+
+### Corregido
+
+- El cortacircuito relee `alerts.json` antes de cada alerta y se abre con la ráfaga, no minutos después (H2) (#62).
+- Scripts de Windows: `kronos-revertir-tarea` no volvía a habilitar la tarea y `kronos-cerrar-sesion` cerraba la sesión sin dejar registro (#70).
+- EXECUTE normaliza las barras duplicadas de las rutas de Windows que entrega Wazuh (#72).
+- `verificar_entrega` en Windows (#66) y exclusión de los 4 documentos DUOC de la Fase 2, que quedan como registro (D-75) (#80).
+
+### Documentación
+
+- Decisiones D-74 a D-80 (#75, #84). Guía de instalación al día con el servidor: partes 01 a 05, 08 a 10 y 13 a 15 (#77, #78, #83). README con las cifras de la v1.0.0 (#83).
+- Documentos de cierre de Nicolás (#74, #82) y de Patricio (#79). Al cierre, los 31 documentos con los resultados de las dos pruebas integrales, la marca de idioma en español de Chile y sus PDF.
+- Evidencia: medición de E3 y E4 con alertas reales (#67), experimento de prompts del paso 2 (#69), PB-F6-05 de punta a punta y prueba integral 2.
+
+### Límites conocidos
+
+- PB-F3-03 (aislar el puesto ante una ejecución remota) sin demostración de punta a punta (D-79).
+- El nivel 1 exitoso no aparece en Telegram ni en la consola; las medidas de persistencia no se revierten solas (D-78); cerrar sesión y terminar un proceso no tienen reversión.
+- Una reversión pedida con el agente desconectado no se reintenta y la consola la deja en «Reversión en curso».
+
+## Semana de cierre (26-10 al 01-11-2026)
+
+Milestone [«v1.0: cierre»](https://github.com/soaria186/kronos-ai/milestone/1). Incluida en la versión 1.0.0.
 
 ### Cambiado
 

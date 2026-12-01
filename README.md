@@ -46,7 +46,7 @@ documentación oficial del proyecto y la guía de instalación tienen su propia 
 ```text
 kronos-ai/
 ├── .github/                        Integración continua, plantilla de PR, forma de trabajo y política de seguridad
-├── Documentacion/                  Los 31 documentos oficiales del proyecto, por área
+├── Documentacion/                  Los 31 documentos oficiales, el informe final, el manual y la presentación
 ├── Fase 1/                         Definición del proyecto (agosto y septiembre de 2026)
 │   ├── Avances/                    Resumen del diseño original, el laboratorio y los objetivos
 │   ├── Documentación Individual/   Autoevaluaciones y diarios de reflexión
@@ -55,7 +55,7 @@ kronos-ai/
 │   ├── Avances/                    El proyecto completo: código, infraestructura, pruebas y documentación técnica
 │   ├── Documentación Individual/   Documentos de cada integrante
 │   └── Documentación Grupal/       Diario de reflexión, Formativa de avance y guías de la Fase 2
-├── Fase 3/                         Reservada para la siguiente fase
+├── Fase 3/                         Cierre y defensa: la presentación final ante la comisión
 ├── Instalacion/                    Guía de instalación, una carpeta por componente
 └── README.md                       Este archivo
 ```
@@ -63,6 +63,9 @@ kronos-ai/
 | Busco… | Está en |
 | :--- | :--- |
 | Los 31 documentos oficiales del proyecto | [`Documentacion`](Documentacion/) |
+| El informe final y el manual del encargado de TI | [`Documentacion/Cierre`](Documentacion/Cierre/) |
+| Los PDF de todos los documentos | [`Fase 2/Documentación Grupal/PDF`](Fase%202/Documentaci%C3%B3n%20Grupal/PDF/) |
+| La presentación de la defensa (27-11-2026) | [`Fase 3`](Fase%203/) y [`Documentacion/Presentacion`](Documentacion/Presentacion/) |
 | La guía de instalación de cada componente, en 15 partes | [`Instalacion`](Instalacion/) |
 | El código de Kronos y cómo correr sus pruebas | [`Fase 2/Avances`](Fase%202/Avances/) |
 | Los diagramas de arquitectura | [`Fase 2/Avances/docs/diagramas`](Fase%202/Avances/docs/diagramas/) |
@@ -147,7 +150,10 @@ El nivel lo fija el catálogo, nunca el modelo, y la severidad de la alerta le p
 (componentes, seguridad, familias, limitaciones, instalación y pruebas) está en
 [`Fase 2/Avances`](Fase%202/Avances/).
 
-## Estado de la versión 1.0
+## Estado de la versión 1.0.0
+
+Publicada el 01-12-2026 con la etiqueta `v1.0.0`, después de la defensa del 27-11. El detalle está en el
+[registro de cambios](Fase%202/Avances/CHANGELOG.md).
 
 | Qué | Evidencia |
 | :--- | :--- |
